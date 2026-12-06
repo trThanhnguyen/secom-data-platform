@@ -1,0 +1,13 @@
+[workspace]
+authors = ["Trương Thanh Nguyên <113072027+trThanhnguyen@users.noreply.github.com>"]
+channels = ['conda-forge']
+name = "secom"
+platforms = ['win-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.12"
+pandas = "*"
+psycopg = "*"
